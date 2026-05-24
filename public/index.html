@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Avinash Dutta — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Avinash Dutta</h1>
+      <p class="lead">Geomatics Engineering student • Geospatial enthusiast</p>
+      <p>Contact: 9829099719 • <a href="mailto:avinashdutta9719@gmail.com">avinashdutta9719@gmail.com</a></p>
+      <p><a class="btn" href="/cv.pdf">Download CV (PDF)</a></p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm Avinash, currently pursuing a Bachelor's degree in Geomatics Engineering at Kathmandu University. I enjoy working with GIS, remote sensing, and building practical mapping solutions for environmental and infrastructure problems.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>B.Sc. Geomatics Engineering — Kathmandu University (ongoing)</li>
+        <li>High School — Completed with focus on mathematics and science</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>GIS & Remote Sensing (QGIS, ArcGIS)</li>
+        <li>Surveying & GNSS</li>
+        <li>Python for geospatial analysis (numpy, pandas, rasterio)</li>
+        <li>Data visualization & mapping</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>Campus mapping using GNSS and post-processing</li>
+        <li>Terrain analysis for flood risk modelling using DEMs</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Get in touch</h2>
+      <form id="contactForm">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Phone<input type="text" name="phone"></label>
+        <label>Message<textarea name="message" required></textarea></label>
+        <button type="submit">Send message</button>
+      </form>
+      <div id="formStatus" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>&copy; Avinash Dutta</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
